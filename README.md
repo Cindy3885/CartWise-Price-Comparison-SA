@@ -7,6 +7,10 @@ CartWise is a South African grocery price-comparison platform designed to help s
 
 The aim is to make grocery shopping comparisons easier, clearer and more accessible, helping South African households make more informed purchasing decisions.
 
+## 🌐 Live Website
+
+[Visit CartWise](https://cartwise-4mb.pages.dev/)
+
 ## 🛒 Participating Retailers
 
 CartWise is designed to compare grocery products across four major South African retailers:
@@ -38,10 +42,6 @@ CartWise can only compare prices that are actually available in the returned dat
 **An unavailable price does not mean that a retailer does not sell the product.** It means that no usable price was available through the data source at the time of the search.
 
 CartWise does not invent, estimate or manufacture missing prices to make comparisons appear complete.
-
-## 🌐 Live Website
-
-[Visit CartWise](https://cartwise-4mb.pages.dev/)
 
 ## 📊 Grocery Price Data
 
