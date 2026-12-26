@@ -278,7 +278,7 @@ All external data requests requiring authentication must be handled by the backe
 
 ---
 
-**Screenshots**
+### Sreenshots
 
 ![Screenshot 1](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw1.png)
 
