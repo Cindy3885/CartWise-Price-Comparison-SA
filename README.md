@@ -298,18 +298,18 @@ CartWise/
 
 ## 📸 CartWise Screenshots
 
-![CW1](https://raw.githubusercontent.com/Cindy3885/CartWise/main/cw1.png)
+![CW1](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw1.png)
 
-![CW2](https://raw.githubusercontent.com/Cindy3885/CartWise/main/cw2.png)
+![CW2](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw2.png)
 
-![CW3](https://raw.githubusercontent.com/Cindy3885/CartWise/main/cw3.png)
+![CW3](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw3.png)
 
-![CW4](https://raw.githubusercontent.com/Cindy3885/CartWise/main/cw4.png)
+![CW4](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw4.png)
 
-![CW5](https://raw.githubusercontent.com/Cindy3885/CartWise/main/cw5.png)
+![CW5](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw5.png)
 
-![CW6](https://raw.githubusercontent.com/Cindy3885/CartWise/main/cw6.png)
+![CW6](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw6.png)
 
-![CW7](https://raw.githubusercontent.com/Cindy3885/CartWise/main/cw7.png)
+![CW7](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw7.png)
 
 COPYRIGHT CINDY SWIGELAAR
