@@ -296,4 +296,14 @@ CartWise/
         ├── search.js
         └── health.js
 
+## Screenshots
+
+![CW1](cw1.png)
+![CW1](cw2.png)
+![CW1](cw3.png)
+![CW1](cw4.png)
+![CW1](cw5.png)
+![CW1](cw6.png)
+![CW1](cw7.png)
+
 COPYRIGHT CINDY SWIGELAAR
