@@ -278,38 +278,19 @@ All external data requests requiring authentication must be handled by the backe
 
 ---
 
-## Repository Structure
+![Screenshot 1](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw1.png)
 
-The project uses the following structure:
+![Screenshot 2](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw2.png)
 
-```text
-CartWise/
-│
-├── index.html
-├── styles.css
-├── app.js
-├── cartwise.png
-├── Readme.md
-│
-└── functions/
-    └── api/
-        ├── search.js
-        └── health.js
+![Screenshot 3](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw3.png)
 
-## 📸 CartWise Screenshots
+![Screenshot 4](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw4.png)
 
-![CW1](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw1.png)
+![Screenshot 5](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw5.png)
 
-![CW2](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw2.png)
+![Screenshot 6](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw6.png)
 
-![CW3](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw3.png)
+![Screenshot 7](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw7.png)
 
-![CW4](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw4.png)
-
-![CW5](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw5.png)
-
-![CW6](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw6.png)
-
-![CW7](https://raw.githubusercontent.com/Cindy3885/CartWise-Price-Comparison-SA/main/cw7.png)
 
 COPYRIGHT CINDY SWIGELAAR
