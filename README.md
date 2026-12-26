@@ -260,7 +260,7 @@ The supported retailer identifiers are:
 
 CartWise requires the following encrypted environment secret in its Cloudflare Pages project:
 
-`LOYALTYHUB_API_KEY`
+`EXTERNAL_API_KEY`
 
 This secret is used by the backend function to authenticate requests to the external grocery data service.
 
@@ -295,3 +295,5 @@ CartWise/
     └── api/
         ├── search.js
         └── health.js
+
+COPYRIGHT CINDY SWIGELAAR
