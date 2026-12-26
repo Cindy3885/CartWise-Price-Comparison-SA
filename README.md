@@ -1,11 +1,10 @@
-
 # CartWise
 
 **Smarter grocery shopping starts here.**
 
-CartWise is a South African grocery price-comparison platform designed to help shoppers compare available grocery products and prices across participating retailers.
+CartWise is an independent South African grocery price-comparison platform designed to help shoppers compare available grocery products and prices across participating retailers.
 
-The aim is to make grocery shopping comparisons easier, clearer and more accessible, helping South African households make more informed purchasing decisions.
+The platform aims to make grocery shopping comparisons easier, clearer and more accessible, helping South African households make more informed purchasing decisions.
 
 ## 🌐 Live Website
 
@@ -13,7 +12,7 @@ The aim is to make grocery shopping comparisons easier, clearer and more accessi
 
 ## 🛒 Participating Retailers
 
-CartWise is designed to compare grocery products across four major South African retailers:
+CartWise supports grocery price comparisons across four major South African retailers:
 
 - Shoprite
 - Checkers
@@ -24,9 +23,9 @@ Each retailer is represented using its recognisable brand colours.
 
 ### Retailer and Price Availability
 
-**Not every retailer will be available for every product search.**
+**Not every retailer will have a price available for every product search.**
 
-Product availability and pricing depend on the information supplied by the third-party data provider.
+Product availability and pricing depend on the information returned by the connected grocery data service.
 
 This means:
 
@@ -34,37 +33,33 @@ This means:
 - Some searches may return prices from only one, two or three retailers.
 - Some retailers may have no matching product or price available.
 - A product may appear in search results without a price from every participating retailer.
-- Certain products or retailer offers may not be included in the provider's available data.
-- Prices and promotions may change, and information may not always reflect the latest in-store offering.
+- Certain products and retailer offers may not be included in the available data.
+- Prices and promotions may change and may not always reflect the latest in-store offering.
 
-CartWise can only compare prices that are actually available in the returned data.
+CartWise only compares prices that are actually available in the returned data.
 
-**An unavailable price does not mean that a retailer does not sell the product.** It means that no usable price was available through the data source at the time of the search.
+**An unavailable price does not mean a retailer does not sell the product.** It means no usable price was available through the connected data service at the time of the search.
 
 CartWise does not invent, estimate or manufacture missing prices to make comparisons appear complete.
 
 ## 📊 Grocery Price Data
 
-CartWise is designed to retrieve grocery product information and retailer offers through the Loyalty Hub API.
+CartWise retrieves grocery product information and retailer offers through an integrated third-party grocery data service.
 
-**Data provider:** https://loyaltyhub.co.za/
-
-**Developer documentation:** https://loyaltyhub.co.za/developers
-
-Loyalty Hub supplies the product and pricing information used for comparisons.
+The integration allows CartWise to retrieve available product listings, retailer information, pricing and promotional details.
 
 ### Price Transparency
 
 Please keep the following in mind:
 
-- Prices are supplied by a third-party data provider.
+- Product and pricing information is supplied through an external data service.
 - Prices may differ from actual shelf prices at individual stores or branches.
-- Retailer product coverage is dependent on available source data.
+- Retailer product coverage depends on available source data.
 - Promotions and loyalty-card prices may have specific conditions.
 - Prices are not guaranteed to be available for every retailer or product.
 - Price information should not be interpreted as guaranteed live in-store pricing.
 
-Where no price is available, CartWise should clearly indicate that the price is unavailable rather than display an invented value.
+Where no price is available, CartWise indicates that the price is unavailable rather than displaying an invented value.
 
 ## ⚙️ Technology Stack
 
@@ -75,29 +70,29 @@ CartWise is built using lightweight web technologies and Cloudflare infrastructu
 - JavaScript
 - Cloudflare Pages
 - Cloudflare Pages Functions
-- Loyalty Hub API
+- External grocery data API integration
 
-## 🔐 API Configuration
+## 🔐 Security and API Configuration
 
-The Cloudflare Pages project uses an environment secret:
+CartWise uses secure server-side environment variables to manage external API credentials.
 
-`LOYALTYHUB_API_KEY`
+API credentials are stored as encrypted Cloudflare environment secrets and are never intentionally exposed in public browser-side code.
 
-The API key must remain private and must never be included in:
+API requests are processed through Cloudflare Pages Functions, keeping sensitive credentials out of the public-facing application.
+
+Credentials must never be included in:
 
 - Public JavaScript files
 - HTML source code
 - GitHub commits
 - Public documentation
 
-API requests are handled through Cloudflare Pages Functions to avoid exposing credentials in the browser.
-
 ## 🔌 API Endpoints
 
 | Endpoint | Description |
 |---|---|
 | `/api/search?q=milk` | Search available grocery products and retailer offers |
-| `/api/health` | Check API-key configuration |
+| `/api/health` | Check server-side API configuration |
 
 ## 🎯 Project Objectives
 
@@ -124,7 +119,7 @@ The project is being developed around API-powered grocery data, retailer compari
 
 API connectivity, product coverage, retailer availability, data freshness and comparison accuracy are subject to ongoing testing and verification.
 
-The availability of products and prices depends on the third-party data source. Complete retailer coverage and pricing for every product are not guaranteed.
+The availability of products and prices depends on the connected third-party data service. Complete retailer coverage and pricing for every product are not guaranteed.
 
 Features will only be described as operational once they have been tested and verified.
 
