@@ -16,6 +16,8 @@ The goal is simple:
 
 https://cartwise-4mb.pages.dev/
 
+CartWise is currently using a free plan with an external API provider, thus if 0 products are found it means the monthly free calls have been reached.
+
 ## Project Owner
 
 **Created and owned by Cindy Swigelaar.**
